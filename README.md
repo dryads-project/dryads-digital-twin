@@ -6,7 +6,7 @@ This repository does not contain the application itself. It is the download gate
 
 ## Download
 
-**[Download DryadsDigitalTwin.zip](DOWNLOAD_URL_HERE)** (about 2.1 GB)
+**[Download DryadsDigitalTwin.zip](https://shared.scanlab.gr/s/zyssXHWWdWBYSWs)** (about 2.1 GB)
 
 SHA-256: `b3466ef24229c893bba065c8670d1445280b76f011ea83aae2914378d45fd24d`
 
